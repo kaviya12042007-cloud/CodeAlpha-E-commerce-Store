@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - Kaviya Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header>
+    <div class="logo">Kaviya<span>Shop</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="cart.html">Cart 🛒</a>
+    </nav>
+  </header>
+
+  <h2 class="section-title">My Cart 🛒</h2>
+
+  
+  <div class="cart-layout">
+
+    
+    <div class="cart-left">
+      <div id="cart-items">
+        
+      </div>
+      <br>
+      <a href="index.html"><button>← Continue Shopping</button></a>
+    </div>
+
+    <!-- RIGHT SIDE - PRICE DETAILS -->
+    <div class="cart-right">
+      <h3>Price Details</h3>
+      <hr>
+      <p>Price: <span id="subTotal">₹0</span></p>
+      <p>Discount: <span style="color:green;">- ₹0</span></p>
+      <p>Delivery: <span style="color:green;">FREE</span></p>
+      <hr>
+      <h3>Total Amount: <span id="total">₹0</span></h3>
+
+      <br>
+      <h4>Delivery Details</h4>
+      <input type="text" id="address" placeholder="Enter Delivery Address">
+      <input type="text" id="phone" placeholder="Phone Number">
+
+      <h4>Payment Method</h4>
+      <select id="payment">
+        <option>Cash on Delivery</option>
+        <option>UPI</option>
+        <option>Card</option>
+      </select>
+
+      <br><br>
+      <button class="buy-btn" onclick="placeOrder()">Place Order</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Kaviya Shop | Made by Kaviya ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaviya Shop - Best Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <div class="topbar">Free Delivery on Orders Above ₹999 | Big Sale - 50% OFF 🔥</div>
+
+  
+  <header>
+    <div class="logo">Kaviya<span>Shop</span></div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for Dress, Mobile, Shoes...">
+      <button onclick="searchProduct()">Search</button>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="cart.html">Cart 🛒 <span id="cartCount">0</span></a>
+    </nav>
+  </header>
+
+  
+  <div class="categories">
+    <button onclick="filterCat('All')">All</button>
+    <button onclick="filterCat('Fashion')">Fashion 👗</button>
+    <button onclick="filterCat('Electronics')">Electronics 📱</button>
+    <button onclick="filterCat('Beauty')">Beauty 💄</button>
+    <button onclick="filterCat('Home')">Home 🏠</button>
+  </div>
+
+  
+  <div class="hero">
+    <h1>Big Sale is Live! 🔥</h1>
+    <p>Up to 70% OFF on Fashion & Electronics</p>
+    <button onclick="document.getElementById('products').scrollIntoView()">Shop Now</button>
+  </div>
+
+  
+  <h2 class="section-title">Trending Products</h2>
+  <div id="products" class="product-grid">
+    
+  </div>
+
+  
+  <footer>
+    <p>© 2026 Kaviya Shop | Made by Kaviya ❤️</p>
+    <p>About | Contact | Privacy Policy | Returns</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
